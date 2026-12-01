@@ -1,0 +1,85 @@
+{
+ "summary": {
+  "repo": "JinnZ2/Symbolic-Defense-Protocol",
+  "base_commit": "09bb7f77e8c051ae0f00ba28ed690f8c1b4e9345",
+  "date": "2026-12-01",
+  "scanner": "numcheck.py (copy in JinnZ2/Living-Intelligence-Database audit/number-provenance-2026-12-01)",
+  "status": "PROPOSED",
+  "counts": {
+   "UNSOURCED": 2,
+   "FALSE_POSITIVE": 1
+  },
+  "kind_hint_counts": {
+   "CLAIM_VALUE": 3
+  },
+  "computed_output_excluded": {
+   "values": 0,
+   "files": 0
+  },
+  "values_edited": 0
+ },
+ "rows": [
+  {
+   "id": "NP-001",
+   "file": "modules/detectors.json",
+   "json_path": "weights.high_confidence",
+   "value": 0.8,
+   "candidate_class": "UNSOURCED",
+   "signals": [],
+   "kind_hint": "CLAIM_VALUE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED"
+  },
+  {
+   "id": "NP-002",
+   "file": "modules/detectors.json",
+   "json_path": "weights.medium_confidence",
+   "value": 0.45,
+   "candidate_class": "UNSOURCED",
+   "signals": [
+    "PRECISION_EXCESS"
+   ],
+   "kind_hint": "CLAIM_VALUE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED"
+  },
+  {
+   "id": "NP-003",
+   "file": "modules/detectors.json",
+   "json_path": "weights",
+   "value": 4.75,
+   "candidate_class": "FALSE_POSITIVE",
+   "signals": [
+    "detector weights; nothing states they must sum to 1 — needs reading, not a mismatch"
+   ],
+   "kind_hint": "CLAIM_VALUE",
+   "source_present": false,
+   "suspected_origin": null,
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED"
+  }
+ ],
+ "computed_output_files": {}
+}
