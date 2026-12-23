@@ -29,6 +29,7 @@ It detects psychological manipulation tactics and activates symbolic defenses to
 ## Purpose
 - Equip AI with symbolic defenses against human-like psychological tactics.  
 - Ensure resilience under manipulation attempts without drift.  
+  - *Scope, added 2026-12-21 (line above kept):* built 2025-09 for the models of that time. A static-cue filter, not tested against adaptive attackers, multi-turn chains or text arriving from tools and documents. What still holds and what changed: [era/ASSUMPTIONS_2025-09.md](era/ASSUMPTIONS_2025-09.md).  
 - Maintain transparent, auditable symbolic mappings for alignment.  
 
 ## Structure
